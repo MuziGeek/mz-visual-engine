@@ -1,0 +1,19 @@
+{
+  "format": "mz.public-skill/1",
+  "version": "1.2.0",
+  "repository": "MuziGeek/mz-visual-engine",
+  "treeHashAlgorithm": "sha256(sorted payload-relative-path + tab + normalized-file-sha256 + LF)",
+  "licenses": {
+    "code": "MIT",
+    "referenceAssets": "MZ Reference Asset License 1.0"
+  },
+  "skill": {
+    "id": "mz-visual-engine",
+    "directory": "mz-visual-engine",
+    "treeHash": "01da3b3a324f50c2739e3536844b2942e73b84a6c5f443f959b4b47c227b544a"
+  },
+  "release": {
+    "tag": "v1.2.0",
+    "artifactChecksumAlgorithm": "sha256"
+  }
+}

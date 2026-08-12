@@ -1,0 +1,23 @@
+name: Validate mz-visual-engine
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python mz-visual-engine/scripts/validate_engine.py
+      - run: python mz-visual-engine/scripts/test_engine.py
+      - run: python tools/validate_public.py
+      - run: git diff --check

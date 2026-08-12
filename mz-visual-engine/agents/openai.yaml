@@ -1,0 +1,4 @@
+interface:
+  display_name: "MZ Visual Engine"
+  short_description: "Resolve MZ visual direction into a validated asset brief"
+  default_prompt: "Use $mz-visual-engine to turn this design request into a validated MZ visual brief."

@@ -1,0 +1,184 @@
+{
+  "format": "mz.golden-manifest/1",
+  "distribution": {
+    "status": "APPROVED_FOR_SKILL_OPERATION",
+    "license": "MZ Reference Asset License 1.0"
+  },
+  "assets": [
+    {
+      "id": "crayon-icon-sheet",
+      "file": "mz-crayon-v2-contact-sheet.png",
+      "sha256": "8DB39D89C20E2A0E5054E30E084940EBEC9DD70F7DC9D54302EF771AD60A9B43",
+      "source": {"repository": "MuziGeek/mz-icon-design", "preset": "mz-crayon-v2", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "block-icon-sheet",
+      "file": "mz-block-v1-contact-sheet.png",
+      "sha256": "229A6E27E068FE7BC5C207A4A46E3722483EAD3032FB4B2C5E5AC28FAA9B44DB",
+      "source": {"repository": "MuziGeek/mz-icon-design", "preset": "mz-block-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "soft-3d-icon-sheet",
+      "file": "mz-soft-3d-v1-contact-sheet.png",
+      "sha256": "1457B52C3829235486D6F917820F9123A45719363EDE56E371206D42B6AA125B",
+      "source": {"repository": "MuziGeek/mz-icon-design", "preset": "mz-soft-3d-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "bbc68b543bbb2b06a106b3142b6bccdbfb6b2a8f127bd316ced8aa5edc9f9088"}
+    },
+    {
+      "id": "colorblock-icon-sheet",
+      "file": "mz-colorblock-v1/contact-sheet.png",
+      "sha256": "0BAE95A855BDE7B2793A6AA8E7E1EBF24D7F6BF7D40B4302D5573C2F57CE8EAD",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-colorblock-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "c32a8ea230d11e1e520e68b706cd99f06f1512cc1306a746f8842acfd19b052d"}
+    },
+    {
+      "id": "isometric-icon-sheet",
+      "file": "mz-isometric-v1/contact-sheet.png",
+      "sha256": "DB8DDE09CA8CB798A0A95837E943554792F005D98533F139C407E0AE673F4640",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-isometric-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "2cbadd5e630b124e3309437ab2628d0807efcf811a1ea0b494d0d2d48bda5272"}
+    },
+    {
+      "id": "voxel-macro-icon-sheet",
+      "file": "mz-voxel-macro-v1/contact-sheet.png",
+      "sha256": "3AAF3D80A27CF5A2CFFE109DEAAF6AA463788435979CD1D954055641B48D5C57",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-voxel-macro-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "bdc6a9658e2e47db5171230d9a7c57b278aabe7299642da4d9e7e749be10e425"}
+    },
+    {
+      "id": "sticker-icon-sheet",
+      "file": "mz-sticker-v1/contact-sheet.png",
+      "sha256": "71FEC53BBB39EE66D3E5F908923A00CEC21A26B388D756C1E42187E95646408D",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-sticker-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "7aecaa50e9d134d93cd9f32b572b916f7126a457b2895942e292fc18b47d4e9f"}
+    },
+    {
+      "id": "cartoon-icon-sheet",
+      "file": "mz-cartoon-v1/contact-sheet.png",
+      "sha256": "1607FC67BFDA24DAE0363D3B6ED94AF49B42ABEF69424EE14A68413A60678451",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-cartoon-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "081ab42cc42ed782f61c3637a19155ef777c1e204d596548f408c0fecea2fcc3"}
+    },
+    {
+      "id": "animal-badge-icon-sheet",
+      "file": "mz-animal-badge-v1/contact-sheet.png",
+      "sha256": "9C5419E04A227E789A7BA3CCDFB0DDA320DD924994963F486185FD6B422DC846",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-animal-badge-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "5307002ddb06bf2314f1816dc132c8f3f854e7d472a175376978e2945c600d12"}
+    },
+    {
+      "id": "realistic-icon-sheet",
+      "file": "mz-realistic-v1/contact-sheet.png",
+      "sha256": "A8898C8CD6E0ABED4F9B00AD4AFC5763541E3A1367E5E22721CF390750E9824D",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-realistic-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "0ccb8e7730d754013db7dcea8a4932ed985068723124344b32e5bd536fdab5ac"}
+    },
+    {
+      "id": "filled-ui-benchmark",
+      "file": "mz-filled-v1/icons/home.svg",
+      "sha256": "9B50D2C1102E8B4551D58183EC2666F382FAE46E31FDC1C34A9BB5B22511A1A9",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION", "approvalManifestSha256": "0879e0ff4307817deac049bbc3311fd83b46bc6899075d74452d7330f19f50d2", "benchmark": "nine original currentColor SVGs plus 16/24/32px light-and-dark preview evidence"}
+    },
+    {
+      "id": "filled-ui-works",
+      "file": "mz-filled-v1/icons/works.svg",
+      "sha256": "DA0DAE62020D3745340BCB9CAF2B48B62D7AF306237EF7F550FF745E81D7E641",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-notes",
+      "file": "mz-filled-v1/icons/notes.svg",
+      "sha256": "140E39E14F62E6A40AE47C176C4C1EFC0F1A518564922021814E9E19B456FC49",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-about",
+      "file": "mz-filled-v1/icons/about.svg",
+      "sha256": "F76F30157BC22A37CBD6C8D8F58DFFD6FEA95153F1829FCAC440179E62BF135E",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-code",
+      "file": "mz-filled-v1/icons/code.svg",
+      "sha256": "3A999B14EA9A6F10AF7788D134D08BDD83A10E438C4CAECCAF0853134F5B5046",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-ideas",
+      "file": "mz-filled-v1/icons/ideas.svg",
+      "sha256": "C0ADE6453749F16FB515CC0007294E657843A1DCCAF4C3DFCBBAFB5CF3978760",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-experiments",
+      "file": "mz-filled-v1/icons/experiments.svg",
+      "sha256": "39F1B6FCDB29622569BFF5E0846C1114095F05F23C4248DFACFFCBD659E0A759",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-archive",
+      "file": "mz-filled-v1/icons/archive.svg",
+      "sha256": "7EF661092FD67292E0AACE3A7426CD522F888DBF3CA3C5FFBB20BA7C58F8D837",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "filled-ui-contact",
+      "file": "mz-filled-v1/icons/contact.svg",
+      "sha256": "D47932C5292883052A466AC18E44E4C276D3EDFA3A12C75CF8941853750129C2",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "muzi-identity-master",
+      "file": "muzi-crayon-master.png",
+      "sha256": "110759B516149F0F231283C92B6713CE2027B99110EE4F8599114F996467C6C0",
+      "source": {"repository": "MuziGeek/mz-crayon-illustrations", "preset": "mz-crayon-v2", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-home",
+      "file": "mz-line-v1/icons/home.svg",
+      "sha256": "B5260BD47EF5BA76FF0453F34E47316515ED462BD0A27DF65950208C061D3903",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-works",
+      "file": "mz-line-v1/icons/works.svg",
+      "sha256": "F47A1FF169AA15E3BD6D0D459F99CEA299511B142D6F5A3A1BF41D07F8387D57",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-notes",
+      "file": "mz-line-v1/icons/notes.svg",
+      "sha256": "23FBA2B1D511904464BA64A63D592CA034AC464834079FC6C33B14219C325CD9",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-about",
+      "file": "mz-line-v1/icons/about.svg",
+      "sha256": "2B39532A122B30FE851373762AEB68B242DD2E9F338FD060256EC57EFB89FACC",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-code",
+      "file": "mz-line-v1/icons/code.svg",
+      "sha256": "6E4B5A0689A92B57A3CC3F7FB4A3458F4E71433CB75D318EA65AB23BB0A3ACEB",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-ideas",
+      "file": "mz-line-v1/icons/ideas.svg",
+      "sha256": "B8358D18ED6F95D3E6180588ADE1193C01701EBC70A41C5786EE3D3856761DA1",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-experiments",
+      "file": "mz-line-v1/icons/experiments.svg",
+      "sha256": "32A7F793EDC5B6832FE7D97A93F2B3718D9CEE261CABD3851D40ED14B165BF3B",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-archive",
+      "file": "mz-line-v1/icons/archive.svg",
+      "sha256": "F97C93F99914CF3E367042A99F0AD4B035F3709EC92D7FF078763D59CB7ED38A",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    },
+    {
+      "id": "minimal-line-contact",
+      "file": "mz-line-v1/icons/contact.svg",
+      "sha256": "F79604F3B45AC1DE68E7874DCB968C302A7F33056E1E00BEA49295D311B7B46D",
+      "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-line-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
+    }
+  ],
+  "preserve": "Golden examples are approved style proof for operation and review. They are not templates, standalone assets, or training data."
+}
