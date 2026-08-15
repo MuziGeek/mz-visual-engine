@@ -40,7 +40,15 @@ def digest(path: Path) -> str:
 
 
 def repository_files() -> list[Path]:
-    return sorted(path for path in ROOT.rglob("*") if path.is_file() and ".git" not in path.relative_to(ROOT).parts and "release" not in path.relative_to(ROOT).parts and not FORBIDDEN_PARTS.intersection(part.lower() for part in path.relative_to(ROOT).parts))
+    files = (
+        path
+        for path in ROOT.rglob("*")
+        if path.is_file()
+        and ".git" not in path.relative_to(ROOT).parts
+        and "release" not in path.relative_to(ROOT).parts
+        and not FORBIDDEN_PARTS.intersection(part.lower() for part in path.relative_to(ROOT).parts)
+    )
+    return sorted(files, key=lambda path: path.relative_to(ROOT).as_posix())
 
 
 def tree_hash() -> str:

@@ -10,7 +10,7 @@
   "skill": {
     "id": "mz-visual-engine",
     "directory": "mz-visual-engine",
-    "treeHash": "01da3b3a324f50c2739e3536844b2942e73b84a6c5f443f959b4b47c227b544a"
+    "treeHash": "1c034a188b7b30b7d3659349cc61367049121ae86d21f5a3b7ebcf5e032d623f"
   },
   "release": {
     "tag": "v1.2.0",
