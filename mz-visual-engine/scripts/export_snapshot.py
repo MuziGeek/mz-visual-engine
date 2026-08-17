@@ -14,6 +14,9 @@ from engine_lib import ENGINE_VERSION, PACKAGE_ROOT, catalog_hash, digest, load_
 TARGETS = {
     "icon": {"profiles": {"icon-ui", "icon-spot"}},
     "illustration": {"profiles": {"knowledge-illustration"}},
+    "zine": {"profiles": {"photo-reconstruction"}},
+    "readme": {"profiles": {"readme-visual"}},
+    "system": {"profiles": {"icon-ui", "icon-spot", "knowledge-illustration", "photo-reconstruction", "readme-visual"}},
 }
 
 
@@ -32,6 +35,7 @@ def selected_files(target: str) -> list[Path]:
         for modifier_id in catalog["presets"][preset_id]["allowedModifiers"]
         if selection["profiles"].intersection(catalog["modifiers"][modifier_id]["allowedProfiles"])
     }
+    token_ids = {catalog["presets"][preset_id].get("tokensRef") for preset_id in preset_ids} - {None}
     files = [
         PACKAGE_ROOT / "schemas" / "mz-contracts-v1.json",
         PACKAGE_ROOT / "references" / "core.md",
@@ -42,6 +46,7 @@ def selected_files(target: str) -> list[Path]:
     ]
     files.extend(PACKAGE_ROOT / "styles" / "presets" / f"{item}.json" for item in sorted(preset_ids))
     files.extend(PACKAGE_ROOT / "styles" / "modifiers" / f"{item}.json" for item in sorted(modifier_ids))
+    files.extend(PACKAGE_ROOT / "tokens" / f"{item}.json" for item in sorted(token_ids))
     files.extend(PACKAGE_ROOT / "profiles" / f"{item}.json" for item in sorted(selection["profiles"]))
     source_ids = {
         source_id
@@ -77,13 +82,21 @@ def main() -> int:
         shutil.copyfile(source, destination)
     entries = [{"path": file.relative_to(PACKAGE_ROOT).as_posix(), "sha256": digest(file)} for file in files]
     snapshot_hash = tree_hash(output, [output / entry["path"] for entry in entries])
+    source_catalog_hash = catalog_hash(load_catalog())
     manifest = {
         "format": "mz.engine-snapshot/1",
         "engineVersion": ENGINE_VERSION,
         "target": args.target,
-        "sourceCatalogHash": catalog_hash(load_catalog()),
+        "sourceCatalogHash": source_catalog_hash,
         "files": entries,
         "snapshotHash": snapshot_hash,
+        "compat": {
+            "format": "mz.engine-compat/1",
+            "engineVersion": ENGINE_VERSION,
+            "target": args.target,
+            "snapshotHash": snapshot_hash,
+            "sourceCatalogHash": source_catalog_hash,
+        },
     }
     (output / "engine-snapshot.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(manifest, ensure_ascii=False, indent=2))

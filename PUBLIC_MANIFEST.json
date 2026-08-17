@@ -1,6 +1,6 @@
 {
   "format": "mz.public-skill/1",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "repository": "MuziGeek/mz-visual-engine",
   "treeHashAlgorithm": "sha256(sorted payload-relative-path + tab + normalized-file-sha256 + LF)",
   "licenses": {
@@ -10,10 +10,10 @@
   "skill": {
     "id": "mz-visual-engine",
     "directory": "mz-visual-engine",
-    "treeHash": "1c034a188b7b30b7d3659349cc61367049121ae86d21f5a3b7ebcf5e032d623f"
+    "treeHash": "9921481b306bb5fafed6bbb1dab74044175d1a26d5ed3a713007d65828fd7fe0"
   },
   "release": {
-    "tag": "v1.2.0",
+    "tag": "v2.0.0",
     "artifactChecksumAlgorithm": "sha256"
   }
 }

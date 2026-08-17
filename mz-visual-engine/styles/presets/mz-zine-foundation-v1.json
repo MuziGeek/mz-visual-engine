@@ -1,0 +1,23 @@
+{
+  "format": "mz.style-preset/1",
+  "id": "mz-zine-foundation-v1",
+  "label": "MZ Archival Zine Foundation V1",
+  "family": "editorial-zine",
+  "version": "1.0.0",
+  "status": "APPROVED_FOR_SKILL_OPERATION",
+  "profiles": ["photo-reconstruction"],
+  "tokensRef": "mz-neutral-core-v1",
+  "allowedModifiers": ["mz-quiet-v1", "mz-handcrafted-v1"],
+  "rules": {
+    "identity": ["archival", "source-faithful", "quiet", "handcrafted"],
+    "geometry": "one preserved photographic evidence field plus restrained paper islands",
+    "stroke": "scanned-paper edges and sparse hand annotations",
+    "color": "derive photographic color from the source and use neutral semantic tokens for added material",
+    "texture": "physical paper, ink, tape, and print texture without artificial distress overload",
+    "composition": "clear evidence hierarchy with purposeful negative space",
+    "depth": "shallow physical collage",
+    "detailBudget": "one source scene, one primary archival treatment, and only user-grounded labels",
+    "avoid": ["invented places", "invented dates", "source subject replacement", "advertising hierarchy", "logos", "watermarks"]
+  },
+  "goldens": {"status": "APPROVED_FOR_SKILL_OPERATION", "reason": "Existing public Zine routes remain the execution authority."}
+}

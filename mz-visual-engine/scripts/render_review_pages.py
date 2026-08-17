@@ -54,7 +54,7 @@ def main() -> int:
         print(manifest_path.parent / "review.html")
     summary = {
         "format": "mz.workbench-style-review-summary/1",
-        "productionApproved": ["mz-line-v1", "mz-crayon-v2", "mz-block-v1", "mz-soft-3d-v1", "mz-filled-v1", "mz-colorblock-v1", "mz-isometric-v1", "mz-voxel-macro-v1", "mz-sticker-v1", "mz-cartoon-v1", "mz-animal-badge-v1", "mz-realistic-v1"],
+        "productionApproved": ["mz-line-v1", "mz-crayon-base-v1", "mz-block-v1", "mz-soft-3d-v1", "mz-filled-v1", "mz-colorblock-v1", "mz-isometric-v1", "mz-voxel-macro-v1", "mz-sticker-v1", "mz-cartoon-v1", "mz-animal-badge-v1", "mz-realistic-v1", "mz-zine-foundation-v1"],
         "approvedGoldenDecision": approved,
         "pendingGoldenDecision": pending,
         "revisionOrFailureEvidence": [

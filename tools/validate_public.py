@@ -94,7 +94,7 @@ def main() -> int:
     try:
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
         expected = tree_hash()
-        if manifest.get("format") != "mz.public-skill/1" or manifest.get("version") != "1.2.0":
+        if manifest.get("format") != "mz.public-skill/1" or manifest.get("version") != "2.0.0":
             errors.append("invalid public manifest format or version")
         if manifest.get("repository") != "MuziGeek/mz-visual-engine":
             errors.append("public manifest repository mismatch")
