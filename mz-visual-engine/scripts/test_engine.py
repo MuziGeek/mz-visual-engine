@@ -46,6 +46,32 @@ class EngineTests(unittest.TestCase):
         brief = resolve_intent(self.intent("knowledge-illustration", "mz-block-v1"), self.catalog)
         self.assertEqual(brief["status"], "UNSUPPORTED_COMBINATION")
 
+    def test_public_crayon_base_is_identity_neutral(self):
+        brief = resolve_intent(self.intent("knowledge-illustration", "mz-crayon-base-v1", ["mz-quiet-v1"]), self.catalog)
+        self.assertEqual(brief["status"], "RESOLVED")
+        self.assertEqual(brief["target"], {"skill": "mz-crayon-illustrations", "mode": "knowledge-illustration"})
+        self.assertEqual(brief["style"]["tokens"]["id"], "mz-neutral-core-v1")
+        self.assertNotIn("characterProfile", brief)
+        self.assertIn("private identity assets", brief["generation"]["avoid"])
+
+    def test_photo_reconstruction_routes_to_zine(self):
+        brief = resolve_intent(self.intent("photo-reconstruction", "mz-zine-foundation-v1", ["mz-quiet-v1"]), self.catalog)
+        self.assertEqual(brief["status"], "RESOLVED")
+        self.assertEqual(brief["target"], {"skill": "mz-minimal-zine-reconstruction", "mode": "photo-reconstruction"})
+
+    def test_readme_visual_routes_without_owner_identity(self):
+        brief = resolve_intent(self.intent("readme-visual", "mz-readme-project-native-v1", ["mz-quiet-v1"]), self.catalog)
+        self.assertEqual(brief["status"], "RESOLVED")
+        self.assertEqual(brief["target"], {"skill": "mz-beautify-readme", "mode": "readme"})
+        self.assertEqual(brief["style"]["tokens"]["id"], "mz-neutral-core-v1")
+        self.assertNotIn("characterProfile", brief)
+        self.assertIn("owner-derived identity", brief["generation"]["avoid"])
+
+    def test_engine_compat_records_source_catalog(self):
+        brief = resolve_intent(self.intent("icon-ui", "mz-line-v1", size=24), self.catalog)
+        self.assertEqual(brief["engineCompat"]["sourceCatalogHash"], brief["engineCompat"]["snapshotHash"])
+        self.assertEqual(len(brief["engineCompat"]["sourceCatalogHash"]), 64)
+
     def test_profile_size_fails_closed(self):
         brief = resolve_intent(self.intent("icon-ui", "mz-line-v1", size=48), self.catalog)
         self.assertEqual(brief["status"], "UNSUPPORTED_COMBINATION")
@@ -61,6 +87,15 @@ class EngineTests(unittest.TestCase):
             source.write_text(source.read_text(encoding="utf-8") + "\n", encoding="utf-8")
             verify = subprocess.run([sys.executable, str(PACKAGE_ROOT / "scripts" / "verify_snapshot.py"), str(destination)], text=True, capture_output=True)
             self.assertNotEqual(verify.returncode, 0)
+
+    def test_all_five_snapshot_targets_export(self):
+        with tempfile.TemporaryDirectory() as temp:
+            for target in ("icon", "illustration", "zine", "readme", "system"):
+                destination = Path(temp) / target
+                export = subprocess.run([sys.executable, str(PACKAGE_ROOT / "scripts" / "export_snapshot.py"), "--target", target, "--output", str(destination)], text=True, capture_output=True)
+                self.assertEqual(export.returncode, 0, export.stderr)
+                manifest = json.loads((destination / "engine-snapshot.json").read_text(encoding="utf-8"))
+                self.assertEqual(manifest["compat"]["sourceCatalogHash"], manifest["sourceCatalogHash"])
 
     def test_approved_realistic_resolves_and_keeps_originality_boundaries(self):
         preset = self.catalog["presets"]["mz-realistic-v1"]
@@ -217,7 +252,7 @@ class EngineTests(unittest.TestCase):
             (candidate / "single-v1").mkdir()
             (candidate / "single-v1" / "contact-sheet.png").write_bytes(b"placeholder")
             (candidate / "review-manifest.json").write_text(json.dumps({
-                "preset": {"id": "mz-soft-3d-v1"}, "engineVersion": "1.2.0", "status": "READY_FOR_REVIEW", "decision": "PENDING", "reviewItems": [],
+                "preset": {"id": "mz-soft-3d-v1"}, "engineVersion": ENGINE_VERSION, "status": "READY_FOR_REVIEW", "decision": "PENDING", "reviewItems": [],
             }), encoding="utf-8")
             (candidate / "golden-approval.json").write_text(json.dumps({"decision": "APPROVED_FOR_SKILL_OPERATION"}), encoding="utf-8-sig")
             command = [sys.executable, str(PACKAGE_ROOT / "scripts" / "render_review_pages.py"), str(root)]

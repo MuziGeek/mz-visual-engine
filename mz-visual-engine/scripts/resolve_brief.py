@@ -14,9 +14,10 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", required=True)
     parser.add_argument("--output")
+    parser.add_argument("--extension", help="explicit mz.visual-extension/1 directory")
     args = parser.parse_args()
     intent = json.loads(Path(args.input).read_text(encoding="utf-8"))
-    result = resolve_intent(intent, load_catalog())
+    result = resolve_intent(intent, load_catalog(extension_root=Path(args.extension) if args.extension else None))
     text = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     if args.output:
         Path(args.output).write_text(text, encoding="utf-8")

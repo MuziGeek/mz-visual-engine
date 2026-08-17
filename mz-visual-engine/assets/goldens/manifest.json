@@ -6,12 +6,6 @@
   },
   "assets": [
     {
-      "id": "crayon-icon-sheet",
-      "file": "mz-crayon-v2-contact-sheet.png",
-      "sha256": "8DB39D89C20E2A0E5054E30E084940EBEC9DD70F7DC9D54302EF771AD60A9B43",
-      "source": {"repository": "MuziGeek/mz-icon-design", "preset": "mz-crayon-v2", "status": "APPROVED_FOR_SKILL_OPERATION"}
-    },
-    {
       "id": "block-icon-sheet",
       "file": "mz-block-v1-contact-sheet.png",
       "sha256": "229A6E27E068FE7BC5C207A4A46E3722483EAD3032FB4B2C5E5AC28FAA9B44DB",
@@ -118,12 +112,6 @@
       "file": "mz-filled-v1/icons/contact.svg",
       "sha256": "D47932C5292883052A466AC18E44E4C276D3EDFA3A12C75CF8941853750129C2",
       "source": {"repository": "MZ Visual Engine evaluation", "preset": "mz-filled-v1", "status": "APPROVED_FOR_SKILL_OPERATION"}
-    },
-    {
-      "id": "muzi-identity-master",
-      "file": "muzi-crayon-master.png",
-      "sha256": "110759B516149F0F231283C92B6713CE2027B99110EE4F8599114F996467C6C0",
-      "source": {"repository": "MuziGeek/mz-crayon-illustrations", "preset": "mz-crayon-v2", "status": "APPROVED_FOR_SKILL_OPERATION"}
     },
     {
       "id": "minimal-line-home",
